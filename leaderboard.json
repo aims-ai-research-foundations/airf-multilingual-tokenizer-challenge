@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:17:05+00:00",
+  "generated_at": "2026-12-22T07:34:26+00:00",
   "metric": "Average tokens per word plus a 100x unknown-token penalty, across Hausa, Swahili, Yoruba and Amharic, plus any amount by which English or French exceeds 1.15 times that average, plus 3x the share of rows the tokenizer fails to reconstruct exactly. Lower is better.",
   "repository": "aims-ai-research-foundations/airf-multilingual-tokenizer-challenge",
   "entries": [
@@ -13,9 +13,9 @@
       "unknown_rate": 0.0,
       "guardrail_penalty": 0.0,
       "reconstruction": 1.0,
-      "speed_chars_per_second": 9596550,
+      "speed_chars_per_second": 7526458,
       "vocab_size": 10000,
-      "evaluated_at": "2026-12-21T07:16:53+00:00",
+      "evaluated_at": "2026-12-22T07:34:08+00:00",
       "fertility_by_language": {
         "en": 2.1186,
         "fr": 2.1052,
@@ -35,9 +35,9 @@
       "unknown_rate": 0.0,
       "guardrail_penalty": 0.0,
       "reconstruction": 1.0,
-      "speed_chars_per_second": 11030412,
+      "speed_chars_per_second": 7015632,
       "vocab_size": 10000,
-      "evaluated_at": "2026-12-21T07:16:53+00:00",
+      "evaluated_at": "2026-12-22T07:34:08+00:00",
       "fertility_by_language": {
         "en": 2.085,
         "fr": 2.0438,
@@ -57,9 +57,9 @@
       "unknown_rate": 0.0,
       "guardrail_penalty": 0.0,
       "reconstruction": 1.0,
-      "speed_chars_per_second": 10408450,
+      "speed_chars_per_second": 6442301,
       "vocab_size": 10000,
-      "evaluated_at": "2026-12-21T07:16:53+00:00",
+      "evaluated_at": "2026-12-22T07:34:08+00:00",
       "fertility_by_language": {
         "en": 2.1081,
         "fr": 2.2037,
@@ -79,9 +79,9 @@
       "unknown_rate": 0.0,
       "guardrail_penalty": 0.0,
       "reconstruction": 1.0,
-      "speed_chars_per_second": 11803903,
+      "speed_chars_per_second": 7287252,
       "vocab_size": 10000,
-      "evaluated_at": "2026-12-21T07:16:53+00:00",
+      "evaluated_at": "2026-12-22T07:34:08+00:00",
       "fertility_by_language": {
         "en": 2.1072,
         "fr": 2.1985,
@@ -101,9 +101,9 @@
       "unknown_rate": 0.0,
       "guardrail_penalty": 0.0,
       "reconstruction": 1.0,
-      "speed_chars_per_second": 10494603,
+      "speed_chars_per_second": 6520158,
       "vocab_size": 10000,
-      "evaluated_at": "2026-12-21T07:16:53+00:00",
+      "evaluated_at": "2026-12-22T07:34:08+00:00",
       "fertility_by_language": {
         "en": 2.0078,
         "fr": 2.0893,
@@ -123,9 +123,9 @@
       "unknown_rate": 0.000603,
       "guardrail_penalty": 0.0,
       "reconstruction": 0.996,
-      "speed_chars_per_second": 12256112,
+      "speed_chars_per_second": 8036842,
       "vocab_size": 10000,
-      "evaluated_at": "2026-12-21T07:16:53+00:00",
+      "evaluated_at": "2026-12-22T07:34:08+00:00",
       "fertility_by_language": {
         "en": 1.9627,
         "fr": 2.0102,
